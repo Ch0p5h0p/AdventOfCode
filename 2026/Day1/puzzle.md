@@ -50,8 +50,23 @@ In this list, the three most common IDs are `*76*`, `*57*`, and `*43*`. Surely, 
 
 Analyze your list of IDs. *What do you get if you multiply together the three IDs which appear most often?*
 
-To begin, [get your puzzle input](1/input).
+Your puzzle answer was `71020800`.
+
+The first half of this puzzle is complete! It provides one gold star: \*
+
+\--- Part Two ---
+----------
+
+That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
+
+While they're loaded onto the train, you go to help the Elves looking for the remaining three types of things they need: *thingamabobs, thingamajigs, and screws*. One of the Elves vaguely recalls her grandfather complaining about how he had to walk all the way across the shed every time he needed a thingamajig, thingamabob, *or* a screw, since there were always so few containers of each.
+
+This time, you'll need to identify the *three least common* IDs in the list. In the example list above, the three least common IDs are `*45*`, `*78*`, and `*55*`; these multiply together to produce *`193050`*.
+
+Analyze your list of IDs again. *What do you get if you multiply together the three IDs which appear least often?*
 
 Answer:
 
-You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text="Dusty+Shed"+-+Day+1+-+Advent+of+Code+2026+#AdventOfCode+https://adventofcode.com/2026/day/1) [Twitter](https://twitter.com/intent/tweet?text="Dusty+Shed"+-+Day+1+-+Advent+of+Code+2026&url=https://adventofcode.com/2026/day/1&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
+Although it hasn't changed, you can still [get your puzzle input](1/input).
+
+You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=I've+completed+Part+One+of+"Dusty+Shed"+-+Day+1+-+Advent+of+Code+2026+#AdventOfCode+https://adventofcode.com/2026/day/1) [Twitter](https://twitter.com/intent/tweet?text=I've+completed+Part+One+of+"Dusty+Shed"+-+Day+1+-+Advent+of+Code+2026&url=https://adventofcode.com/2026/day/1&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
